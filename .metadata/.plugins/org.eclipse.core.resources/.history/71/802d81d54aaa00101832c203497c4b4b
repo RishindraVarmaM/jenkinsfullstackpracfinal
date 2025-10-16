@@ -1,0 +1,5 @@
+com/donation/model/Donation.class
+com/donation/DonationinventorybackendApplication.class
+com/donation/controller/DonationController.class
+com/donation/service/DonationService.class
+com/donation/repository/DonationRepository.class

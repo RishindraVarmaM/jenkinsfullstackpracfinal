@@ -1,0 +1,2 @@
+INDEX VERSION 1.4+/Users/rishi/Desktop/prac_projects/Jenkins-Inventory/Donation-Inventory/.metadata/.plugins/org.eclipse.wst.jsdt.core/indexes
+2200817891.index

@@ -1,6 +1,6 @@
 
 const config = {
-  url: "http://localhost:8080/api/donations" 
+  url: "http://localhost:2030/donationbackendfinal/api/donations"
 };
 
 export default config;
